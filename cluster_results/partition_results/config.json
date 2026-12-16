@@ -1,0 +1,18 @@
+{
+  "spark_version": "4.2.0.1-4.3.0-2",
+  "master": "yarn",
+  "default_parallelism": 2,
+  "shuffle_partitions": "8",
+  "aqe": "false",
+  "ansi": "false",
+  "maxPartitionBytes": "134217728b",
+  "parquet_codec": "snappy",
+  "python": "3.10.4",
+  "os": "Linux-5.15.0-185-generic-x86_64-with-glibc2.35",
+  "cpu_count": 4,
+  "seed": 42,
+  "files": 2,
+  "sizes": [
+    100000
+  ]
+}

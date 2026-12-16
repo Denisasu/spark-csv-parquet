@@ -1,0 +1,4 @@
+﻿rows,csv_size_mb,parquet_size_mb,space_saving_percent,csv_write_sec,parquet_write_sec,write_speedup,csv_files,parquet_files
+100000,9.803,5.657,42.29,9.515,5.971,1.594,8,8
+1000000,98.981,56.437,42.98,18.376,14.588,1.26,8,8
+10000000,999.365,556.498,44.31,155.51,114.695,1.356,4,4

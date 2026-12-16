@@ -1,0 +1,18 @@
+{
+  "spark_version": "4.3.0",
+  "master": "local[1]",
+  "default_parallelism": 1,
+  "shuffle_partitions": "8",
+  "aqe": "false",
+  "ansi": "false",
+  "maxPartitionBytes": "134217728b",
+  "parquet_codec": "snappy",
+  "python": "3.13.2",
+  "os": "Windows-11-10.0.26200-SP0",
+  "cpu_count": 8,
+  "seed": 42,
+  "files": 4,
+  "sizes": [
+    10000000
+  ]
+}

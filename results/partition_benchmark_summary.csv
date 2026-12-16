@@ -1,0 +1,5 @@
+﻿dataset,query,repeats,mean_sec,median_sec,min_sec,max_sec
+parquet,Q1_count,3,0.43468,0.397422,0.351048,0.555569
+parquet,Q5_filter_date,3,1.524726,1.575648,1.397636,1.600894
+parquet_partitioned,Q1_count,3,1.043819,1.044095,1.000934,1.086429
+parquet_partitioned,Q5_filter_date,3,0.226303,0.227511,0.22331,0.228087

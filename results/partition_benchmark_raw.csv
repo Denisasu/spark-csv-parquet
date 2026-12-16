@@ -1,0 +1,13 @@
+﻿dataset,query,run,time_sec,files,partitions,size_bytes
+parquet,Q1_count,1,0.397422,4,5,583530770
+parquet,Q1_count,2,0.555569,4,5,583530770
+parquet,Q1_count,3,0.351048,4,5,583530770
+parquet,Q5_filter_date,1,1.600894,4,5,583530770
+parquet,Q5_filter_date,2,1.575648,4,5,583530770
+parquet,Q5_filter_date,3,1.397636,4,5,583530770
+parquet_partitioned,Q1_count,1,1.086429,90,7,550256004
+parquet_partitioned,Q1_count,2,1.044095,90,7,550256004
+parquet_partitioned,Q1_count,3,1.000934,90,7,550256004
+parquet_partitioned,Q5_filter_date,1,0.228087,90,7,550256004
+parquet_partitioned,Q5_filter_date,2,0.227511,90,7,550256004
+parquet_partitioned,Q5_filter_date,3,0.22331,90,7,550256004

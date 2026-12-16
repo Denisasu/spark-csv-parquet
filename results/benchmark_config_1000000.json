@@ -1,0 +1,19 @@
+{
+  "date": "2026-11-11T23:11:16",
+  "spark_version": "4.3.0",
+  "master": "local[2]",
+  "cores": 2,
+  "shuffle_partitions": 8,
+  "repeats": 3,
+  "warmups": 1,
+  "driver_memory": "4g",
+  "sizes": [
+    1000000
+  ],
+  "formats": [
+    "csv",
+    "parquet"
+  ],
+  "python": "3.13.2",
+  "os": "Windows-11-10.0.26200-SP0"
+}

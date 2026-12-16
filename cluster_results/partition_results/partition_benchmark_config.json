@@ -1,0 +1,14 @@
+{
+  "date": "2026-12-15T14:41:30",
+  "spark_version": "4.2.0.1-4.3.0-2",
+  "master": "yarn",
+  "cores": 1,
+  "shuffle_partitions": 2,
+  "repeats": 3,
+  "warmups": 1,
+  "driver_memory": "1g",
+  "rows": 100000,
+  "partition_column": "event_date",
+  "partition_count": 90,
+  "partition_write_sec": 11.889
+}

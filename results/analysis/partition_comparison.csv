@@ -1,0 +1,3 @@
+﻿query,parquet_sec,partitioned_parquet_sec,speedup,result
+Q1_count,0.43468,1.043819,0.416,Замедление
+Q5_filter_date,1.524726,0.226303,6.738,Ускорение

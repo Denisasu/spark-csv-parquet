@@ -1,0 +1,14 @@
+{
+  "date": "2026-11-12T22:45:32",
+  "spark_version": "4.3.0",
+  "master": "local[1]",
+  "cores": 1,
+  "shuffle_partitions": 8,
+  "repeats": 3,
+  "warmups": 1,
+  "driver_memory": "2g",
+  "rows": 10000000,
+  "partition_column": "event_date",
+  "partition_count": 90,
+  "partition_write_sec": null
+}

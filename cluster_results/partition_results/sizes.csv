@@ -1,0 +1,3 @@
+n,fmt,files,size_bytes,write_sec
+100000,csv,2,10178342,8.838
+100000,parquet,2,5930617,3.248

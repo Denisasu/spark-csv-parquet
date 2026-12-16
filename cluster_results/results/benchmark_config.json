@@ -1,0 +1,19 @@
+{
+  "date": "2026-12-15T14:33:11",
+  "spark_version": "4.2.0.1-4.3.0-2",
+  "master": "yarn",
+  "cores": 1,
+  "shuffle_partitions": 2,
+  "repeats": 1,
+  "warmups": 0,
+  "driver_memory": "1g",
+  "sizes": [
+    100000
+  ],
+  "formats": [
+    "csv",
+    "parquet"
+  ],
+  "python": "3.10.4",
+  "os": "Linux-5.15.0-185-generic-x86_64-with-glibc2.35"
+}
